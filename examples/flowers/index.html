@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лепесток — новогодний сертификат</title>
+  <meta name="description" content="Подарите букет, который близкий человек соберёт на свой вкус вместе с флористом.">
+  <meta name="theme-color" content="#263b32">
+  <meta property="og:title" content="Лепесток — новогодний сертификат">
+  <meta property="og:description" content="Подарите букет, который близкий человек соберёт на свой вкус вместе с флористом.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../script.js" defer></script>
+</head>
+<body class="flowers" id="top">
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="bar wrap">
+    <a class="quiet" href="../../index.html#examples">Все примеры</a>
+    <span class="brand">Лепесток</span>
+    <span class="demo-label">Демо</span>
+  </header>
+  <main id="main">
+    <section class="wrap editor" id="builder">
+      <div class="editor-heading"><p class="season">Цветочная мастерская · Новогодний подарок</p><h1>Цветы среди зимы</h1><p>Подарите букет, который близкий человек соберёт на свой вкус вместе с флористом.</p></div>
+      <noscript><p>Для интерактивного предпросмотра включите JavaScript.</p></noscript>
+      <div class="builder">
+        <form class="gift-form" autocomplete="off">
+          <fieldset>
+            <legend>Номинал сертификата</legend>
+            <label class="option"><input type="radio" name="gift" value="2500" data-preview="2 500 ₽" checked><span><strong>2 500 ₽</strong><small>Небольшой букет</small></span></label>
+            <label class="option"><input type="radio" name="gift" value="5000" data-preview="5 000 ₽"><span><strong>5 000 ₽</strong><small>Сезонный букет</small></span></label>
+            <label class="option"><input type="radio" name="gift" value="10000" data-preview="10 000 ₽"><span><strong>10 000 ₽</strong><small>Большой букет</small></span></label>
+          </fieldset>
+          <label for="recipient">Имя получателя</label>
+          <input id="recipient" maxlength="40" placeholder="Например, Анна">
+          <label for="wish">Пожелание</label>
+          <textarea id="wish" rows="3" maxlength="140" placeholder="Напишите несколько слов"></textarea>
+        </form>
+        <div class="preview">
+          <div class="print flowers" id="certificate" aria-label="Предпросмотр сертификата">
+            <div class="face">
+              <div class="letterhead"><span>Лепесток</span><small>Подарочный сертификат</small></div>
+              <img class="plate" src="../../art/camellia.webp" alt="">
+              <div class="print-title">Зимний букет</div>
+            </div>
+            <div class="dedication"><strong id="preview-name">Для тебя</strong><p id="preview-wish">Пусть среди зимы у тебя будет немного весны.</p></div>
+            <div class="stub"><b id="preview-gift">2 500 ₽</b><small>Образец · не действует</small></div>
+          </div>
+          <button class="action" type="button" id="print">Печать образца / PDF</button>
+          <p class="muted">Откроется окно печати, где также можно сохранить образец в PDF.</p>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section demo-terms">
+      <h2>Что получает владелец</h2>
+      <div><p>Флорист подберёт цветы из сезонного ассортимента в пределах выбранной суммы. Дату получения можно обсудить с мастерской.</p><p class="muted">Это вымышленный бизнес. Суммы и условия приведены для примера.</p></div>
+    </section>
+  </main>
+  <footer class="bar wrap"><a href="../../index.html#examples">Все примеры</a><a href="../../index.html#contacts">Контакты автора</a></footer>
+</body>
+</html>

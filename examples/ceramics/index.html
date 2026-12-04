@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Круг и Пламя — новогодний сертификат</title>
+  <meta name="description" content="Подарите вечер за гончарным кругом или за ручной лепкой. Всё, что получится, можно будет забрать после обжига.">
+  <meta name="theme-color" content="#263b32">
+  <meta property="og:title" content="Круг и Пламя — новогодний сертификат">
+  <meta property="og:description" content="Подарите вечер за гончарным кругом или за ручной лепкой. Всё, что получится, можно будет забрать после обжига.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../script.js" defer></script>
+</head>
+<body class="ceramics" id="top">
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="bar wrap">
+    <a class="quiet" href="../../index.html#examples">Все примеры</a>
+    <span class="brand">Круг и Пламя</span>
+    <span class="demo-label">Демо</span>
+  </header>
+  <main id="main">
+    <section class="wrap editor" id="builder">
+      <div class="editor-heading"><p class="season">Гончарная мастерская · Новогодний подарок</p><h1>За гончарный круг</h1><p>Подарите вечер за гончарным кругом или за ручной лепкой. Всё, что получится, можно будет забрать после обжига.</p></div>
+      <noscript><p>Для интерактивного предпросмотра включите JavaScript.</p></noscript>
+      <div class="builder">
+        <form class="gift-form" autocomplete="off">
+          <fieldset>
+            <legend>Мастер-класс</legend>
+            <label class="option"><input type="radio" name="gift" value="solo" data-preview="На круге · 2 900 ₽" checked><span><strong>На круге</strong><small>2 900 ₽ · 1 человек · 2 часа</small></span></label>
+            <label class="option"><input type="radio" name="gift" value="duo" data-preview="Вдвоём · 5 400 ₽"><span><strong>Вдвоём</strong><small>5 400 ₽ · 2 человека · 2 часа</small></span></label>
+            <label class="option"><input type="radio" name="gift" value="hand" data-preview="Ручная лепка · 3 200 ₽"><span><strong>Ручная лепка</strong><small>3 200 ₽ · 1 человек · 2 часа</small></span></label>
+          </fieldset>
+          <label for="recipient">Имя получателя</label>
+          <input id="recipient" maxlength="40" placeholder="Например, Анна">
+          <label for="wish">Пожелание</label>
+          <textarea id="wish" rows="3" maxlength="140" placeholder="Напишите несколько слов"></textarea>
+        </form>
+        <div class="preview">
+          <div class="print ceramics" id="certificate" aria-label="Предпросмотр сертификата">
+            <div class="face">
+              <div class="letterhead"><span>Круг и Пламя</span><small>Билет в мастерскую</small></div>
+              <img class="plate" src="../../art/clay.webp" alt="">
+              <div class="print-title">Мастер-класс</div>
+            </div>
+            <div class="dedication"><strong id="preview-name">Для тебя</strong><p id="preview-wish">Сделай что-нибудь, что захочется оставить себе.</p></div>
+            <div class="stub"><b id="preview-gift">На круге · 2 900 ₽</b><small>Образец · не действует</small></div>
+          </div>
+          <button class="action" type="button" id="print">Печать образца / PDF</button>
+          <p class="muted">Откроется окно печати, где также можно сохранить образец в PDF.</p>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section demo-terms">
+      <h2>Что получает владелец</h2>
+      <div><p>Глина, инструменты и обжиг входят в пример предложения. Мастерская согласует удобное время занятия и сообщит, когда изделие будет готово.</p><p class="muted">Это вымышленный бизнес. Суммы и условия приведены для примера.</p></div>
+    </section>
+  </main>
+  <footer class="bar wrap"><a href="../../index.html#examples">Все примеры</a><a href="../../index.html#contacts">Контакты автора</a></footer>
+</body>
+</html>
